@@ -1,0 +1,13 @@
+{
+  "background_color": "#272525",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "RockSolidTips",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "RockSolidTips",
+  "start_url": "/",
+  "theme_color": "#ff1493",
+  "id": "/",
+  "description": "Direct tipping app for all service workers\nDirect tips. No middlemen"
+}
